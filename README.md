@@ -28,7 +28,7 @@ electron-proxy --env curl -s ifconfig.me
 
 **All Flags:**
 
-- `-c`/`--chromium` (default unless -e is set)
+- `-c`/`--chromium` (default unless `-e` is set)
 - `-t`/`--tun`
 - `-e`/`--env`
 
